@@ -1,0 +1,22 @@
+name: load_margin
+description: "Load Margin Tracker: commission, wallet float and profit from e-load and prepaid recharge sales. Offline, on-device, no account."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # The one plugin: keeps the book on the phone between launches.
+  shared_preferences: ^2.5.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

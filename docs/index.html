@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; form-action 'self'">
+<title>Load Margin Tracker — does selling e-load pay? · Open MSME</title>
+<meta name="description" content="Free offline phone app for sari-sari stores and recharge retailers: log each e-load or prepaid recharge sale and see the commission, the loading-wallet float and the profit from load alone, by day, week and denomination.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Load Margin Tracker — does selling e-load pay?">
+<meta property="og:description" content="Log each load by network and denomination; see commission, wallet float and daily and weekly profit from load alone. Offline, no account.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/accent.css">
+<script src="assets/theme-init.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <span class="dot"></span>
+      <b>Open MSME</b>
+      <span class="tag">load margin tracker</span>
+    </a>
+    <span class="sp"></span>
+    <a class="home" href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">All tools</a>
+    <button class="themer" data-themer type="button">Theme</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Retail &amp; sari-sari · India + Philippines</div>
+      <h1>Load Margin Tracker: does selling e-load actually pay?</h1>
+      <p class="lede">Load is one of the busiest things a sari-sari store or recharge counter sells &mdash; and one of the least understood. A few centavos of commission on a &#8369;15 load is invisible until somebody adds it up. Log each sale in two taps and this app adds it up: commission, wallet float, and the profit from load alone, today and this week.</p>
+      <div class="who">
+        <span class="pill">Sari-sari stores selling Globe / Smart / DITO load and GCash cash-in</span>
+        <span class="pill">Indian retailers doing prepaid recharge and DTH top-ups</span>
+        <span class="pill reg">On-device only</span>
+        <span class="pill reg">No account</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="card">
+      <div class="prose">
+        <h2>What it does</h2>
+        <p>Every load you sell goes in as one line: the network, the load amount, and what the customer paid. The price fills itself in as face value plus your markup, and you can change it for a single sale.</p>
+        <p>Each network carries the <strong>commission %</strong> from <em>your own</em> retailer or distributor terms &mdash; the app presets none, because rates differ by platform and change. Before you save, the app shows the commission, the markup, the profit on that load, and what the wallet will hold afterwards. Those numbers are frozen with the sale, so raising a rate later never rewrites last week.</p>
+        <p>Every loading wallet &mdash; a retailer SIM, a multi-network e-load app, a recharge portal, a GCash store account &mdash; has a running <strong>float balance</strong>: top-ups, rebates and corrections in, sales out. It warns when float runs low, estimates how many days it will last at your recent pace, and when the wallet app shows a different number you type that number in and the difference is booked as a visible correction.</p>
+        <p>The report answers the question in the title: loads sold, load value, cash collected, commission, markup, profit, margin on cash and profit per load &mdash; for today, yesterday, this week, last week, the last 7 days or this month &mdash; broken down <strong>by network and by denomination</strong>, with bars for the last 7 days and the last 8 weeks.</p>
+
+        <h2>Three ways a wallet pays you</h2>
+        <ul>
+          <li><strong>Taken off each sale</strong> &mdash; the wallet is charged face value minus commission.</li>
+          <li><strong>Credited later as a rebate</strong> &mdash; the wallet is charged full face; the app tracks commission earned but not yet credited.</li>
+          <li><strong>Discount when topping up</strong> &mdash; the wallet is charged full face; you paid less cash than the float you received, and the report lists those discounts.</li>
+        </ul>
+        <p>Profit per sale is the same in all three &mdash; price minus face plus commission. Only the wallet balance moves differently.</p>
+
+        <h2>Worked example</h2>
+        <p>Globe / TM at an <strong>example</strong> 5% commission (use your own rate) with a &#8369;1 markup, from a wallet that takes commission off each sale. One day:</p>
+        <table class="breakdown">
+          <thead><tr><th>Sold</th><th class="num">Price each</th><th class="num">Commission each</th><th class="num">Profit each</th><th class="num">Profit</th></tr></thead>
+          <tbody>
+            <tr><td>20 &times; &#8369;15</td><td class="num">&#8369;16</td><td class="num">&#8369;0.75</td><td class="num">&#8369;1.75</td><td class="num">&#8369;35.00</td></tr>
+            <tr><td>6 &times; &#8369;50</td><td class="num">&#8369;51</td><td class="num">&#8369;2.50</td><td class="num">&#8369;3.50</td><td class="num">&#8369;21.00</td></tr>
+            <tr><td>2 &times; &#8369;100</td><td class="num">&#8369;101</td><td class="num">&#8369;5.00</td><td class="num">&#8369;6.00</td><td class="num">&#8369;12.00</td></tr>
+            <tr><td><strong>28 loads</strong></td><td class="num">&#8369;828 collected</td><td class="num">&#8369;40</td><td class="num"></td><td class="num"><strong>&#8369;68.00</strong></td></tr>
+          </tbody>
+        </table>
+        <p>&#8369;40 commission + &#8369;28 markup = <strong>&#8369;68 profit, 8.21% of the cash collected</strong>. The wallet went down by &#8369;760 (&#8369;800 of load less &#8369;40 commission). The &#8369;15 loads earned most in total only because there were many of them &mdash; which is exactly what the per-denomination table is for. This example is one of the app&rsquo;s automated tests.</p>
+
+        <h2>Build &amp; run</h2>
+        <p>Flutter 3.44 or newer. Connect an Android phone, or start an emulator, and run:</p>
+<pre><code>git clone https://github.com/Sreenivas-Sadhu-Prabhakara/load-margin-tracker.git
+cd load-margin-tracker
+
+flutter pub get
+flutter run                 # on a connected phone or emulator
+
+flutter test                # margin, float and report rules
+flutter analyze
+
+flutter build apk --release # Android
+flutter build ios --release # iOS, on a Mac with Xcode</code></pre>
+
+        <h2>Rules it follows</h2>
+        <p>The arithmetic is yours to check: commission is face value &times; your rate, rounded half-up to the centavo or paisa; profit is price &minus; (face &minus; commission); money is kept as whole centavos/paise and rates as whole basis points, never as binary fractions.</p>
+        <p>For context only &mdash; the app implements none of these: e-money and cash-in in the Philippines fall under Bangko Sentral ng Pilipinas rules (BSP Circular No. 649, Series of 2009, on e-money, and later BSP rules on cash agents &mdash; check current rules); in India, the RBI Master Directions on Prepaid Payment Instruments (2021) and the RBI Know Your Customer (KYC) Direction, 2016. Whether you may charge a markup above face value depends on your telco or platform terms &mdash; check them.</p>
+      </div>
+
+      <h2>Features</h2>
+      <div class="featgrid">
+        <div class="feat"><h3>Two-tap logging</h3><p>Network chip, denomination chip, save. Amounts you sell often appear as chips by themselves.</p></div>
+        <div class="feat"><h3>Commission made visible</h3><p>Commission, markup and profit on every load before you save it, frozen with the sale.</p></div>
+        <div class="feat"><h3>Wallet float</h3><p>Running balance per wallet, low-float alert, days left at your recent pace, and a one-step match to the wallet app.</p></div>
+        <div class="feat"><h3>By denomination</h3><p>Which load amounts actually earn, per network &mdash; count, profit per load, total and margin.</p></div>
+        <div class="feat"><h3>Daily and weekly</h3><p>Today, this week, last week, last 7 days, this month, plus 7-day and 8-week profit bars.</p></div>
+        <div class="feat"><h3>Failed loads</h3><p>Mark a load that did not go through; it stays on the list and counts nowhere.</p></div>
+        <div class="feat"><h3>CSV export</h3><p>Sales and wallet movements, copied to the clipboard for a spreadsheet or your accountant.</p></div>
+        <div class="feat"><h3>Offline and private</h3><p>No account, no server, no analytics. The book is one file on the phone.</p></div>
+      </div>
+
+      <div class="note">
+        <p><strong>What this app does not do.</strong> It is <strong>not connected to any telco, GCash, Maya or recharge portal</strong>: it does not sell load, read your wallet or verify a transaction. You log each sale; &ldquo;Match to app&rdquo; keeps the book honest against the real wallet.</p>
+        <p><strong>It knows no commission rates.</strong> Every network starts at 0% and the home screen says so until you enter yours. Profit is only as right as the rate you type, and your distributor may round differently by up to one centavo or paisa per sale.</p>
+        <p>Markup is a flat amount per network; bracket fees (such as a cash-in fee per &#8369;500) are entered by changing the price on that sale. Profit is from load alone &mdash; it does not count your time, the phone, or the cash tied up in float.</p>
+        <p>It computes <strong>no tax</strong> (commission income may be taxable &mdash; ask your accountant), performs <strong>no KYC</strong> and applies no e-money limits. There is <strong>no cloud backup or sync</strong>: the CSV export is your backup, and restoring from it is not provided.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>Open MSME · open-source tool for MSMEs in India &amp; the Philippines · MIT</span>
+    <span><a href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">All tools</a></span>
+  </div>
+</footer>
+
+<script src="assets/ui.js"></script>
+</body>
+</html>
